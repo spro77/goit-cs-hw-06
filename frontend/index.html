@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Головна сторінка</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <nav class="navbar navbar-expand navbar-dark bg-dark">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="/">
+                        <img src="/static/logo.png" alt="logo">
+                    </a>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav me-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="/">Головна</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/message">Повідомлення</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="p-3 pb-md-4 mx-auto text-center">
+                <h1 class="display-4 fw-normal">Python Web Application</h1>
+                <p class="fs-5 text-muted">
+                    Простий веб-застосунок з HTTP та Socket серверами та інтеграцією з MongoDB
+                </p>
+            </div>
+        </header>
+
+        <main class="container">
+            <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+                <div class="col">
+                    <div class="card mb-4 rounded-3 shadow-sm">
+                        <div class="card-header py-3">
+                            <h4 class="my-0 fw-normal">HTTP Server</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title mb-3">
+                                3000 <small class="text-muted fw-light">порт</small>
+                            </h1>
+                            <h5>Технології:</h5>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li>Python HTTP Server</li>
+                                <li>Маршрутизація</li>
+                                <li>Статичні файли</li>
+                                <li>Обробка форм</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card mb-4 rounded-3 shadow-sm border-primary">
+                        <div class="card-header py-3 text-bg-primary border-primary">
+                            <h4 class="my-0 fw-normal">Socket Server</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title mb-3">
+                                5001 <small class="text-muted fw-light">порт</small>
+                            </h1>
+                            <h5>Технології:</h5>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li>UDP протокол</li>
+                                <li>JSON обмін</li>
+                                <li>Threading</li>
+                                <li>MongoDB інтеграція</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card mb-4 rounded-3 shadow-sm">
+                        <div class="card-header py-3">
+                            <h4 class="my-0 fw-normal">MongoDB</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title mb-3">
+                                NoSQL <small class="text-muted fw-light">база</small>
+                            </h1>
+                            <h5>Можливості:</h5>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li>Збереження повідомлень</li>
+                                <li>Timestamp документів</li>
+                                <li>Docker volumes</li>
+                                <li>Персистентність даних</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="mt-5">
+            <p class="text-center">&copy; 2025 GoIT CS HW-06</p>
+        </footer>
+    </div>
+</body>
+</html>
